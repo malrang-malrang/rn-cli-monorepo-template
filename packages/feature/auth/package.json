@@ -1,0 +1,20 @@
+{
+  "name": "@workspace/feature-auth",
+  "version": "0.0.1",
+  "private": true,
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "node ../../../node_modules/jest/bin/jest.js --config ../../../jest.config.js --runInBand --watchman=false --no-cache --testPathPattern=packages/feature/auth/src/__tests__"
+  },
+  "types": "src/index.ts",
+  "peerDependencies": {
+    "@react-navigation/native": "*",
+    "@react-navigation/native-stack": "*",
+    "react": "*",
+    "react-native": "*"
+  },
+  "dependencies": {
+    "@workspace/core-mobile": "workspace:*",
+    "@workspace/design-system": "workspace:*"
+  }
+}

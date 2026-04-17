@@ -1,0 +1,42 @@
+// AUTO-GENERATED FILE. DO NOT EDIT.
+// Run: yarn images
+
+export const IMAGES = {
+  appLogo: require('../../assets/images/appLogo.png'),
+  applelogo20: require('../../assets/images/applelogo20.png'),
+  bubblegrey14: require('../../assets/images/bubblegrey14.png'),
+  cameranavy24: require('../../assets/images/cameranavy24.png'),
+  checkprimary24: require('../../assets/images/checkprimary24.png'),
+  chevronleftblack20: require('../../assets/images/chevronleftblack20.png'),
+  chevronleftprimary24: require('../../assets/images/chevronleftprimary24.png'),
+  chevronrightgrey24: require('../../assets/images/chevronrightgrey24.png'),
+  chevronrightprimary24: require('../../assets/images/chevronrightprimary24.png'),
+  copy24: require('../../assets/images/copy24.png'),
+  eyegrey14: require('../../assets/images/eyegrey14.png'),
+  googlelogo20: require('../../assets/images/googlelogo20.png'),
+  heartfrey14: require('../../assets/images/heartfrey14.png'),
+  heartred14: require('../../assets/images/heartred14.png'),
+  infogrey24: require('../../assets/images/infogrey24.png'),
+  kakaologo20: require('../../assets/images/kakaologo20.png'),
+  keyboardhide24: require('../../assets/images/keyboardhide24.png'),
+  letterPrimary24: require('../../assets/images/letterPrimary24.png'),
+  more24: require('../../assets/images/more24.png'),
+  pencelprimary60: require('../../assets/images/pencelprimary60.png'),
+  pencelwhite16: require('../../assets/images/pencelwhite16.png'),
+  persongrey52: require('../../assets/images/persongrey52.png'),
+  picture24: require('../../assets/images/picture24.png'),
+  pinprimary28: require('../../assets/images/pinprimary28.png'),
+  placegrey24: require('../../assets/images/placegrey24.png'),
+  share24: require('../../assets/images/share24.png'),
+  stargrey40: require('../../assets/images/stargrey40.png'),
+  staryellowfill40: require('../../assets/images/staryellowfill40.png'),
+  staryellowhalf40: require('../../assets/images/staryellowhalf40.png'),
+  vote24: require('../../assets/images/vote24.png'),
+  warningred18: require('../../assets/images/warningred18.png'),
+  xcircle24: require('../../assets/images/xcircle24.png'),
+  xcircleblack30: require('../../assets/images/xcircleblack30.png'),
+  xcirclegrey30: require('../../assets/images/xcirclegrey30.png'),
+  xgrey16: require('../../assets/images/xgrey16.png'),
+} as const;
+
+export type ImageKeys = keyof typeof IMAGES;

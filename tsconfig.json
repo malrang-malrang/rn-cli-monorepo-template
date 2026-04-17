@@ -1,6 +1,19 @@
 {
   "extends": "@react-native/typescript-config",
   "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@workspace/core-mobile": ["packages/core-mobile/src/index"],
+      "@workspace/core-mobile/*": ["packages/core-mobile/src/*"],
+      "@workspace/design-system": ["packages/design-system/src/index"],
+      "@workspace/design-system/*": ["packages/design-system/src/*"],
+      "@workspace/feature-auth": ["packages/feature/auth/src/index"],
+      "@workspace/feature-auth/*": ["packages/feature/auth/src/*"],
+      "@workspace/feature-template": ["packages/feature/__template__/src/index"],
+      "@workspace/feature-template/*": ["packages/feature/__template__/src/*"],
+      "@workspace/feature-user": ["packages/feature/user/src/index"],
+      "@workspace/feature-user/*": ["packages/feature/user/src/*"]
+    },
     "types": ["jest"]
   },
   "include": ["**/*.ts", "**/*.tsx"],
